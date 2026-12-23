@@ -20,7 +20,7 @@ jobs:
           mapa = {
             'villa-asana-editadas-web': ('Villa Asana', 31),
             'seremonia-515-editadas-web': ('Seremonia 515', 27),
-            'casa-jungle-editadas-web': ('Casa Jungle Park', 52),
+            'casa-jungle-editadas-web': ('Casa Jungle', 52),
             'helices-b201-editadas-web': ('Hélices B201', 11),
             'casa-jardin-la-veleta-editadas-web': ('Casa Jardín La Veleta', 7),
             'estudio-37-xiibkaab-editadas-web': ('Estudio 37 · Xiibkaab', 17),
@@ -35,7 +35,7 @@ jobs:
               for r, n in zip(rutas, nombres):
                   shutil.copy(r, n)
               total += len(nombres)
-              mm = re.search(r"nombre:\s*'" + re.escape(nombre) + "'", html); assert mm, nombre; pos = mm.start()
+              mm = re.search(r"nombre:\s*'" + re.escape(nombre), html); assert mm, nombre; pos = mm.start()
               assert pos != -1, nombre
               m = re.search(r'fotos:\s*\[[^\]]*\]', html[pos:])
               assert m, nombre
