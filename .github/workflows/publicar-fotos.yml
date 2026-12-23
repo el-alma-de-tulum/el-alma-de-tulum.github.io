@@ -1,0 +1,58 @@
+name: Publicar fotos editadas
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar y descomprimir fotos
+        run: |
+          curl -L -o /tmp/fotos.zip https://github.com/el-alma-de-tulum/el-alma-de-tulum.github.io/releases/download/fotos-editadas-20261223/fotos-editadas-todas.zip
+          mkdir -p /tmp/fotos && unzip -o -q /tmp/fotos.zip -d /tmp/fotos
+          find /tmp/fotos -name '*.webp' | wc -l
+      - name: Copiar webp y actualizar galerias
+        run: |
+          python3 - <<'PY'
+          import os, re, shutil, glob
+          mapa = {
+            'villa-asana-editadas-web': ('Villa Asana', 31),
+            'seremonia-515-editadas-web': ('Seremonia 515', 27),
+            'casa-jungle-editadas-web': ('Casa Jungle Park', 52),
+            'helices-b201-editadas-web': ('Hélices B201', 11),
+            'casa-jardin-la-veleta-editadas-web': ('Casa Jardín La Veleta', 7),
+            'estudio-37-xiibkaab-editadas-web': ('Estudio 37 · Xiibkaab', 17),
+            'seremonia-origen-310-editadas-web': ('Seremonia Origen 310', 29),
+          }
+          html = open('index.html', encoding='utf-8').read()
+          total = 0
+          for carpeta, (nombre, esperado) in mapa.items():
+              rutas = sorted(glob.glob(f'/tmp/fotos/**/{carpeta}/*.webp', recursive=True))
+              assert len(rutas) == esperado, (carpeta, len(rutas), esperado)
+              nombres = [os.path.basename(r) for r in rutas]
+              for r, n in zip(rutas, nombres):
+                  shutil.copy(r, n)
+              total += len(nombres)
+              mm = re.search(r"nombre:\s*'" + re.escape(nombre) + "'", html); assert mm, nombre; pos = mm.start()
+              assert pos != -1, nombre
+              m = re.search(r'fotos:\s*\[[^\]]*\]', html[pos:])
+              assert m, nombre
+              nueva = 'fotos: [' + ', '.join("'" + n + "'" for n in nombres) + ']'
+              ini = pos + m.start(); fin = pos + m.end()
+              html = html[:ini] + nueva + html[fin:]
+              print(nombre, len(nombres), nombres[0])
+          assert total == 174, total
+          open('index.html', 'w', encoding='utf-8').write(html)
+          for viejo in ['seremonia-515-01.webp','seremonia-515-02.webp','seremonia-515-03.webp','seremonia-515-04.webp','seremonia-515-05.webp']:
+              if os.path.exists(viejo): os.remove(viejo)
+          print('total', total)
+          PY
+      - name: Commit y push
+        run: |
+          git config user.name 'axellopez250195'
+          git config user.email 'axellopez250195@gmail.com'
+          git add -A -- '*.webp' index.html
+          git commit -m 'Publicar 174 fotos editadas y galerias completas'
+          git push
