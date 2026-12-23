@@ -22,8 +22,8 @@ jobs:
             'seremonia-515-editadas-web': ('Seremonia 515', 27),
             'casa-jungle-editadas-web': ('Casa Jungle', 52),
             'helices-b201-editadas-web': ('Hélices B201', 11),
-            'casa-jardin-la-veleta-editadas-web': ('Casa Jardín La Veleta', 7),
-            'estudio-37-xiibkaab-editadas-web': ('Estudio 37 · Xiibkaab', 17),
+            'casa-jardin-la-veleta-editadas-web': ('Casa Jardín', 7),
+            'estudio-37-xiibkaab-editadas-web': ('Estudio 37', 17),
             'seremonia-origen-310-editadas-web': ('Seremonia Origen 310', 29),
           }
           html = open('index.html', encoding='utf-8').read()
