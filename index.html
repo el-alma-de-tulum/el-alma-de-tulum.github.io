@@ -375,6 +375,21 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .revelar{opacity:1;transform:none}
 }
+
+.convenio{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--arena-2);border-radius:var(--radio);box-shadow:var(--sombra-2);overflow:hidden}
+.convenio>summary{cursor:pointer;list-style:none;padding:30px 34px;display:flex;align-items:center;gap:20px;background:linear-gradient(135deg,var(--selva),var(--selva-3));color:#fff}
+.convenio>summary::-webkit-details-marker{display:none}
+.convenio .conv-sello{flex:0 0 auto;width:62px;height:62px;border-radius:50%;border:2px solid var(--oro-2);display:grid;place-items:center;font-family:var(--serif);font-size:1.7rem;color:var(--oro-2)}
+.convenio>summary h3{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.4rem);margin:0;line-height:1.05}
+.convenio>summary p{margin:.25em 0 0;color:#e9f2ef;font-size:.98rem}
+.convenio .conv-flecha{margin-left:auto;font-size:1.5rem;color:var(--oro-2);transition:transform .25s}
+.convenio[open] .conv-flecha{transform:rotate(180deg)}
+.conv-lugares{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:28px;background:var(--arena)}
+.conv-lugar{background:#fff;border:1px solid var(--arena-2);border-top:5px solid var(--oro);border-radius:var(--radio-s);padding:24px;box-shadow:var(--sombra-1)}
+.conv-lugar .conv-tipo{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:700;color:var(--coral)}
+.conv-lugar h4{font-family:var(--serif);font-size:1.65rem;margin:.25em 0 .3em;color:var(--selva);line-height:1.05}
+.conv-lugar p{color:var(--gris);margin:0 0 14px;line-height:1.55}
+.conv-promo{display:inline-block;background:var(--arena);border:1px dashed var(--oro);color:var(--selva);font-weight:700;border-radius:999px;padding:7px 13px;font-size:.88rem}
 </style>
 </head>
 <body>
@@ -501,6 +516,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
       <a href="#propiedades">Propiedades</a>
       <a href="#costos">Tarifas</a>
       <a href="#largo-plazo">Largo plazo</a>
+      <a href="#convenios">Convenios</a>
       <a href="#reservar">Cómo reservar</a>
       <a href="#ubicacion">Ubicación</a>
       <a href="#faq">Preguntas</a>
@@ -702,6 +718,48 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
       <h2 id="test-titulo">Lo que se llevan de Tulum</h2>
     </div>
     <div class="testimonios revelar" id="testimonios-lista"></div>
+  </div>
+</section>
+
+
+<!-- ===================== CONVENIOS Y DESCUENTOS ===================== -->
+<section class="seccion" id="convenios" aria-labelledby="convenios-titulo">
+  <div class="contenedor">
+    <div class="titulo-sec centro revelar">
+      <span class="eyebrow">Aliados</span>
+      <h2 id="convenios-titulo">Convenios y descuentos</h2>
+      <p>Beneficios para nuestros huéspedes con empresas aliadas en Tulum. Pregúntanos al reservar cómo aplicarlos.</p>
+    </div>
+    <details class="convenio revelar" open>
+      <summary>
+        <span class="conv-sello" aria-hidden="true">A</span>
+        <span>
+          <h3>Grupo Agavero</h3>
+          <p>Antro, beach club y restaurante en Tulum</p>
+        </span>
+        <span class="conv-flecha" aria-hidden="true">▾</span>
+      </summary>
+      <div class="conv-lugares">
+        <article class="conv-lugar">
+          <span class="conv-tipo">Antro · Vida nocturna</span>
+          <h4>KORA Nightclub</h4>
+          <p>El antro que administramos en Tulum: música electrónica y fiesta hasta tarde.</p>
+          <span class="conv-promo">Descuentos y promociones por confirmar</span>
+        </article>
+        <article class="conv-lugar">
+          <span class="conv-tipo">Beach club · Zona hotelera</span>
+          <h4>KUUL</h4>
+          <p>Beach club del Grupo Agavero en la zona hotelera de Tulum, frente al mar.</p>
+          <span class="conv-promo">Descuentos y promociones por confirmar</span>
+        </article>
+        <article class="conv-lugar">
+          <span class="conv-tipo">Restaurante</span>
+          <h4>Agavero</h4>
+          <p>El restaurante del Grupo Agavero en Tulum.</p>
+          <span class="conv-promo">Descuentos y promociones por confirmar</span>
+        </article>
+      </div>
+    </details>
   </div>
 </section>
 
