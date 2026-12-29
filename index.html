@@ -405,6 +405,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
   .tarjeta .precio{padding:6px 10px;font-size:.9rem}
   .largo-card .precio-largo{margin:4px 0 10px}
 }
+#costos{padding-top:50px}#costos .titulo-sec{margin-bottom:24px}.tarifas-detalle summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
@@ -630,18 +631,6 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
       <p>Tarifas generales por noche en pesos mexicanos, iguales todo el año.</p>
     </div>
     <div class="costos-wrap">
-      <div class="panel revelar">
-        <h3>Tarifas por propiedad</h3>
-        <p class="sub">Desglose de lo que compone tu estancia.</p>
-        <div class="tabla-scroll">
-          <table class="tabla-tarifas" id="tablaTarifas">
-            <caption class="sr-only">Tarifas generales por propiedad</caption>
-            <thead><tr><th scope="col">Propiedad</th><th scope="col">Tarifa por noche</th><th scope="col">Huésped extra</th><th scope="col">Limpieza</th><th scope="col">Depósito de garantía</th></tr></thead>
-            <tbody></tbody>
-          </table>
-        </div>
-        <p class="nota">Para reservar se solicita un apartado del 50% del total de hospedaje; el resto se liquida según se acuerde al confirmar. Limpieza y depósito de garantía se definen al cotizar.</p>
-      </div>
       <div class="panel revelar retraso-1" id="calculadora">
         <h3>Calculadora de estancia</h3>
         <p class="sub">Elige propiedad, fechas y huéspedes.</p>
@@ -664,6 +653,17 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
           <div id="cResultado" aria-live="polite"></div>
         </div>
       </div>
+      <details class="panel revelar tarifas-detalle"><summary style="cursor:pointer;font-family:var(--serif);font-size:1.7rem;color:var(--selva);font-weight:600">Tarifas por propiedad</summary>
+                <p class="sub">Desglose de lo que compone tu estancia.</p>
+        <div class="tabla-scroll">
+          <table class="tabla-tarifas" id="tablaTarifas">
+            <caption class="sr-only">Tarifas generales por propiedad</caption>
+            <thead><tr><th scope="col">Propiedad</th><th scope="col">Tarifa por noche</th><th scope="col">Huésped extra</th><th scope="col">Limpieza</th><th scope="col">Depósito de garantía</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nota">Para reservar se solicita un apartado del 50% del total de hospedaje; el resto se liquida según se acuerde al confirmar. Limpieza y depósito de garantía se definen al cotizar.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -878,6 +878,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
           <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><use href="#ico-wa"/></svg>
           Solicitar por WhatsApp
         </button>
+        <div id="mBroker" style="text-align:right;font-size:.72rem;color:var(--gris);margin-top:6px"></div>
       </aside>
     </div>
   </div>
@@ -1334,7 +1335,7 @@ function abrirModal(id, opciones = {}){
   const p = porId(id); if (!p) return;
   M.p = p; M.ll = opciones.llegada || ''; M.sa = opciones.salida || ''; M.origen = document.activeElement;
   const base = M.ll ? deStr(M.ll) : new Date(); M.mes = new Date(base.getFullYear(), base.getMonth(), 1);
-  $('#mZona').textContent = p.zona; $('#mTitulo').textContent = p.nombre;
+  $('#mZona').textContent = p.zona; $('#mTitulo').textContent = p.nombre; $('#mBroker').textContent = p.broker || 'Glow Property Solutions';
   $('#mTipo').textContent = p.tipo; $('#mSpecs').innerHTML = specsHtml(p); $('#mDesc').textContent = p.descripcion;
   $('#mAmen').innerHTML = p.amenidades.map(a => `<li>${esc(a)}</li>`).join('');
   const cot = porCotizar(p);
