@@ -978,7 +978,7 @@ const CONFIG = {
     {
       id: 'villa-asana', nombre: 'Villa Asana', zona: 'La Veleta',
       tipo: 'Villa privada', recamaras: 4, banos: 4, max: 10,
-      tarifa: 12000, extra: null, limpieza: null, deposito: null,
+      tarifa: 0, extra: null, limpieza: 0, deposito: 0,
       resumen: 'Una villa privada en el corazón de La Veleta, con alberca y jacuzzi.',
       descripcion: 'Una villa privada en el corazón de La Veleta. Alberca privada con jacuzzi y jardín tropical para todo el día, interiores amplios listos para convivir, recámaras frescas para descansar de verdad y un roof terrace con vista a la selva que es otro nivel de la villa.',
       amenidades: ['Alberca privada con jacuzzi','Jardín tropical','Roof terrace con vista a la selva','Cocina gourmet','Sala y comedor','Área de yoga y meditación','Aire acondicionado','WiFi de fibra óptica','Estacionamiento para 2 autos','Seguridad 24/7'],
@@ -988,7 +988,7 @@ const CONFIG = {
     {
       id: 'seremonia-515', nombre: 'Seremonia 515', zona: 'Aldea Zamá',
       tipo: 'Departamento', recamaras: 2, banos: 2, max: 6,
-      tarifa: null, extra: null, limpieza: null, deposito: null,
+      tarifa: 0, extra: null, limpieza: 0, deposito: 0,
       resumen: 'Un refugio contemporáneo rodeado de selva, con amenidades de desarrollo.',
       descripcion: 'Un refugio contemporáneo rodeado de selva en Aldea Zamá. La terraza es el corazón de la propiedad; interiores amplios y acogedores, recámaras serenas y baños con acabados cálidos. Disfruta la alberca infinity, el gimnasio y el rooftop del desarrollo.',
       amenidades: ['Alberca común infinity','Gimnasio','Rooftop','Concierge','Terraza','Aire acondicionado','WiFi','Estacionamiento'],
@@ -998,7 +998,7 @@ const CONFIG = {
     {
       id: 'casa-jungle', nombre: 'Casa Jungle', zona: 'Selva · cenotes',
       tipo: 'Casa de tres niveles · Jungle Park Residences', recamaras: 3, banos: 2, max: 8,
-      tarifa: null, extra: null, limpieza: null, deposito: null,
+      tarifa: 0, extra: null, limpieza: 0, deposito: 0,
       resumen: 'Tu hogar en la naturaleza, con alberca privada en el rooftop sobre la selva.',
       descripcion: 'Una casa de tres niveles en Jungle Park Residences, cerca de los cenotes. Alberca privada en el rooftop sobre la selva, terraza con barra, asador y pérgola, sala y comedor en planta abierta, cocina equipada lista para usar y recámaras con clósets y luz natural.',
       amenidades: ['Alberca privada en rooftop','Deck y terraza con asador','Hamacas','Cocina equipada','Aire acondicionado','WiFi Starlink','Estacionamiento','Amenidades del desarrollo'],
@@ -1008,7 +1008,7 @@ const CONFIG = {
     {
       id: 'helices-b201', nombre: 'Hélices B201', zona: 'Tulum Country Club',
       tipo: 'Departamento', recamaras: 1, banos: 1, max: 4,
-      tarifa: 1950, extra: null, limpieza: null, deposito: null,
+      tarifa: 0, extra: null, limpieza: 0, deposito: 0,
       resumen: 'Departamento de 1 recámara con dos balcones, ideal para 4 huéspedes.',
       descripcion: 'Departamento en Tulum Country Club con una habitación, sala-comedor, cocina, un baño y dos balcones. Aire acondicionado y lavasecadora: práctico para estancias cortas o largas, ideal para 4 huéspedes.',
       amenidades: ['2 balcones','Sala-comedor','Cocina','Aire acondicionado','Lavasecadora','Ideal para 4 huéspedes'],
@@ -1018,9 +1018,9 @@ const CONFIG = {
     {
       id: 'casa-jardin-veleta', nombre: 'Casa Jardín de La Veleta', zona: 'La Veleta',
       tipo: 'Casa con jardín', recamaras: null, banos: null, max: 8,
-      tarifa: 1800,
-      extra: { monto: 450, incluidos: 4 },   // PENDIENTE confirmar cuántos huéspedes incluye la tarifa base
-      limpieza: null, deposito: null,
+      tarifa: 0,
+      extra: { monto: 0, incluidos: 4 },   // PENDIENTE confirmar cuántos huéspedes incluye la tarifa base
+      limpieza: 0, deposito: 0,
       resumen: 'Casa con alberca y jardín en La Veleta para grupos de hasta 8 huéspedes.',
       descripcion: 'Casa con alberca y jardín tropical en La Veleta, una de las zonas más buscadas de Tulum, para grupos y familias de hasta 8 huéspedes.',
       amenidades: ['Alberca','Jardín tropical','Hasta 8 huéspedes','Ubicación en La Veleta'],
@@ -1030,7 +1030,7 @@ const CONFIG = {
   
 ,{
  id:'estudio-37-xiibkaab',nombre:'Estudio 37 · Xiibkaab',zona:'Aldea Zamá',tipo:'Estudio · Xiibkaab · Av. Kukulkán',
- recamaras:1,banos:1,max:2,tarifa:null,extra:null,limpieza:null,deposito:null,mensual:null,
+ recamaras:1,banos:1,max:2,tarifa:0,extra:null,limpieza:0,deposito:0,mensual:null,
  resumen:'Estudio con cama king y vista a la selva en Av. Kukulkán, Aldea Zama. Precio por cotizar.',
  descripcion:'Estudio en Xiibkaab, sobre Av. Kukulkán en Aldea Zama, Tulum: cama king con vista a la selva, cocina equipada con isla, TV, escritorio, baño con lavabo de piedra y aire acondicionado. El desarrollo tiene rooftop con alberca infinity, deck y pérgola, alberca en planta baja, gimnasio, coworking, grill & bar, zen garden, fire pit y yoga deck, con recepción y seguridad 24/7, elevador y estacionamiento. Precio por noche y renta mensual por cotizar; limpieza y depósito por definir al cotizar.',
  amenidades:['Cama king con vista a la selva','Cocina equipada con isla','TV','Escritorio','Baño con lavabo de piedra','Aire acondicionado','Rooftop con alberca infinity','Deck y pérgola','Alberca en planta baja','Gimnasio','Coworking','Grill & bar','Zen garden','Fire pit','Yoga deck','Recepción y seguridad 24/7','Elevador','Estacionamiento'],
@@ -1076,7 +1076,7 @@ const CONFIG = {
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const PROPS = CONFIG.PROPIEDADES;
-const PROPS_CORTO = PROPS.filter(p => !(p.mensual && !p.tarifa)); /* solo vacacionales por noche; las mensuales van en Largo plazo */
+const PROPS_CORTO = PROPS.filter(p => !(p.mensual && p.tarifa === null)); /* solo vacacionales por noche; las mensuales van en Largo plazo */
 PROPS.forEach(p=>{if(p.fotos&&window.FOTOS_ALVARO)p.fotos=p.fotos.map(f=>window.FOTOS_ALVARO[f]||f)});
 const porId = id => PROPS.find(p => p.id === id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1087,9 +1087,9 @@ const sumarDias = (s, n) => { const d = deStr(s); d.setDate(d.getDate()+n); retu
 const hoyStr = () => aStr(new Date());
 const nochesEntre = (a, b) => Math.round((deStr(b) - deStr(a)) / 864e5);
 const fechaLarga = s => deStr(s).toLocaleDateString('es-MX', { day: 'numeric', month: 'short', year: 'numeric' });
-/* Regla de oro: nunca mostrar $0. Cualquier monto vacío o cero se muestra como «por cotizar». */
-const dinero = n => (typeof n === 'number' && n > 0) ? '$' + Math.round(n).toLocaleString('es-MX') + ' MXN' : 'por cotizar';
-const porCotizar = p => !(typeof p.tarifa === 'number' && p.tarifa > 0);
+/* Corto plazo en $0 por indicación de Axel (costos por actualizar); null sigue «por cotizar». */
+const dinero = n => (typeof n === 'number' && n >= 0) ? '$' + Math.round(n).toLocaleString('es-MX') + ' MXN' : 'por cotizar';
+const porCotizar = p => typeof p.tarifa !== 'number';
 const CHIP_COTIZAR = '<span class="chip-cotizar">Precio por cotizar — consúltanos</span>';
 const CHIP_DEF = '<span class="chip-def">Por definir al cotizar</span>';
 
@@ -1126,8 +1126,8 @@ function htmlDesglose(p, c, huespedes){
     if (c.extraN) filas.push(`<tr><td>${c.extraN} huésped${c.extraN===1?'':'es'} extra × ${c.noches} noche${pl(c.noches)} × ${dinero(p.extra.monto)}</td><td>${dinero(c.extraMonto)}</td></tr>`);
     else filas.push(`<tr class="sutil"><td>Huésped extra (a partir del ${p.extra.incluidos+1}º)</td><td>No aplica</td></tr>`);
   }
-  filas.push(`<tr class="sutil"><td>Limpieza</td><td>${p.limpieza > 0 ? dinero(p.limpieza) : 'Por definir al cotizar'}</td></tr>`);
-  filas.push(`<tr class="sutil"><td>Depósito de garantía (reembolsable)</td><td>${p.deposito > 0 ? dinero(p.deposito) : 'Por definir al cotizar'}</td></tr>`);
+  filas.push(`<tr class="sutil"><td>Limpieza</td><td>${typeof p.limpieza === 'number' ? dinero(p.limpieza) : 'Por definir al cotizar'}</td></tr>`);
+  filas.push(`<tr class="sutil"><td>Depósito de garantía (reembolsable)</td><td>${typeof p.deposito === 'number' ? dinero(p.deposito) : 'Por definir al cotizar'}</td></tr>`);
   filas.push(`<tr class="total"><td>Total estimado de hospedaje</td><td>${dinero(c.total)}</td></tr>`);
   filas.push(`<tr class="apartado"><td>Apartado ${Math.round(CONFIG.APARTADO_PCT*100)}% para reservar</td><td>${dinero(c.total*CONFIG.APARTADO_PCT)}</td></tr>`);
   filas.push(`<tr class="sutil"><td>Restante</td><td>${dinero(c.total - c.total*CONFIG.APARTADO_PCT)}</td></tr>`);
@@ -1289,7 +1289,7 @@ function renderCatalogo(){
   }).join('');
   activarRevelar(); activarTilt();
 }
-function celdaMonto(n){ return n > 0 ? dinero(n) : CHIP_DEF; }
+function celdaMonto(n){ return typeof n === 'number' ? dinero(n) : CHIP_DEF; }
 function renderTablaTarifas(){
   $('#tablaTarifas tbody').innerHTML = PROPS_CORTO.map(p => {
     const cot = porCotizar(p);
