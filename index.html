@@ -548,9 +548,9 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <nav class="nav" id="nav" aria-label="Principal">
-      <a href="#propiedades">Propiedades</a>
-      <a href="#costos">Tarifas</a>
       <a href="#largo-plazo">Largo plazo</a>
+      <a href="#propiedades">Corto plazo</a>
+      <a href="#costos">Tarifas</a>
       <a href="#convenios">Convenios</a>
       <a href="#reservar">Cómo reservar</a>
       <a href="#ubicacion">Ubicación</a>
@@ -611,8 +611,8 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
       </button>
     </form>
     <div class="hero-ctas">
-      <a class="btn btn-oro" href="#propiedades">Rentas vacacionales</a>
-      <a class="btn btn-vidrio" href="#largo-plazo">Propiedades a largo plazo</a>
+      <a class="btn btn-oro" href="#largo-plazo">Propiedades a largo plazo</a>
+      <a class="btn btn-vidrio" href="#propiedades">Rentas vacacionales</a>
     </div>
     <div class="hero-datos" aria-label="Datos destacados">
       <div><b>69</b>propiedades</div>
@@ -624,6 +624,28 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
 </section>
 
 <!-- ===================== PROPIEDADES ===================== -->
+<!-- ===================== LARGO PLAZO ===================== -->
+<section class="seccion largo" id="largo-plazo" aria-labelledby="largo-titulo">
+  <div class="contenedor">
+    <div class="titulo-sec centro revelar">
+      <span class="eyebrow">Largo plazo</span>
+      <h2 id="largo-titulo">Propiedades a largo plazo</h2>
+      <p>¿Te quedas varios meses en Tulum? Estas propiedades también están disponibles con renta mensual.</p>
+    </div>
+    <div class="filtros largo-filtros revelar" role="group" aria-label="Filtros de largo plazo">
+      <div class="campo campo-buscar"><label for="lNombre">Buscar por nombre</label><input id="lNombre" type="search" placeholder="Nombre del inmueble" aria-label="Buscar por nombre" autocomplete="off"></div>
+      <div class="campo"><label for="lZona">Zona</label><select id="lZona"><option value="">Todas</option></select></div>
+      <div class="campo"><label for="lRec">Recámaras</label><select id="lRec"><option value="">Cualquiera</option><option value="0">Estudio</option><option value="1">1 recámara</option><option value="2">2 recámaras</option><option value="3">3+ recámaras</option></select></div>
+      <div class="campo"><label for="lCosto">Costo mensual</label><select id="lCosto"><option value="">Todos</option><option value="hasta15000">Hasta $15,000 MXN</option><option value="15001-25000">$15,001 a $25,000 MXN</option><option value="mas25000">Más de $25,000 MXN</option><option value="cotizar">Precio por cotizar</option></select></div>
+      <div class="campo"><label for="lCap">Capacidad</label><select id="lCap"><option value="0">Cualquiera</option><option value="2">2+ personas</option><option value="4">4+ personas</option><option value="6">6+ personas</option></select></div>
+      <div class="campo"><label for="lPet">Pet friendly</label><select id="lPet"><option value="">Todos</option><option value="si">Pet friendly</option></select></div>
+      <div class="campo"><label for="lTitular">Titular</label><select id="lTitular"><option value="">Todos</option></select></div>
+      <div class="contador" id="lConteo" aria-live="polite"></div>
+    </div>
+    <div class="largo-rejilla" id="largoRejilla"></div>
+  </div>
+</section>
+
 <section class="seccion" id="propiedades" aria-labelledby="prop-titulo">
   <div class="contenedor">
     <div class="titulo-sec revelar">
@@ -687,27 +709,6 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}
   </div>
 </section>
 
-<!-- ===================== LARGO PLAZO ===================== -->
-<section class="seccion largo" id="largo-plazo" aria-labelledby="largo-titulo">
-  <div class="contenedor">
-    <div class="titulo-sec centro revelar">
-      <span class="eyebrow">Largo plazo</span>
-      <h2 id="largo-titulo">Propiedades a largo plazo</h2>
-      <p>¿Te quedas varios meses en Tulum? Estas propiedades también están disponibles con renta mensual.</p>
-    </div>
-    <div class="filtros largo-filtros revelar" role="group" aria-label="Filtros de largo plazo">
-      <div class="campo campo-buscar"><label for="lNombre">Buscar por nombre</label><input id="lNombre" type="search" placeholder="Nombre del inmueble" aria-label="Buscar por nombre" autocomplete="off"></div>
-      <div class="campo"><label for="lZona">Zona</label><select id="lZona"><option value="">Todas</option></select></div>
-      <div class="campo"><label for="lRec">Recámaras</label><select id="lRec"><option value="">Cualquiera</option><option value="0">Estudio</option><option value="1">1 recámara</option><option value="2">2 recámaras</option><option value="3">3+ recámaras</option></select></div>
-      <div class="campo"><label for="lCosto">Costo mensual</label><select id="lCosto"><option value="">Todos</option><option value="hasta15000">Hasta $15,000 MXN</option><option value="15001-25000">$15,001 a $25,000 MXN</option><option value="mas25000">Más de $25,000 MXN</option><option value="cotizar">Precio por cotizar</option></select></div>
-      <div class="campo"><label for="lCap">Capacidad</label><select id="lCap"><option value="0">Cualquiera</option><option value="2">2+ personas</option><option value="4">4+ personas</option><option value="6">6+ personas</option></select></div>
-      <div class="campo"><label for="lPet">Pet friendly</label><select id="lPet"><option value="">Todos</option><option value="si">Pet friendly</option></select></div>
-      <div class="campo"><label for="lTitular">Titular</label><select id="lTitular"><option value="">Todos</option></select></div>
-      <div class="contador" id="lConteo" aria-live="polite"></div>
-    </div>
-    <div class="largo-rejilla" id="largoRejilla"></div>
-  </div>
-</section>
 
 <!-- ===================== CÓMO RESERVAR ===================== -->
 <section class="seccion" id="reservar" aria-labelledby="reservar-titulo">
